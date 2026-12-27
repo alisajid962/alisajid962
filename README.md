@@ -8,7 +8,7 @@
   <a href="https://linkedin.com/in/ali-sajid-1919a1292" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:alisjaid.tech@gmail.com">
+  <a href="mailto:alisajid.tech@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <img src="https://img.shields.io/badge/Location-Sahiwal,%20Punjab,%20Pakistan-informational?style=for-the-badge" />
@@ -25,7 +25,7 @@
 - 🔭 Currently building projects in **Machine Learning**, **Computer Vision**, and **Full-Stack Web Development**
 - 🌱 Studying **Software Engineering** at Comsats University, Sahiwal
 - 💡 Passionate about turning data and code into practical, real-world solutions
-- 📫 Reach me at **alisjaid.tech@gmail.com**
+- 📫 Reach me at **alisajid.tech@gmail.com**
 - ⚡ Fun fact: I built a live surveillance system that can detect threats and email admins in real time
 
 ---
@@ -114,7 +114,7 @@ CGPA: 3.49 / 4.0 &nbsp;|&nbsp; Coursework: Machine Learning, Data Structures & A
   <a href="https://linkedin.com/in/ali-sajid-1919a1292" target="_blank">
     <img src="https://img.shields.io/badge/Connect%20on-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:alisjaid.tech@gmail.com">
+  <a href="mailto:alisajid.tech@gmail.com">
     <img src="https://img.shields.io/badge/Email%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
